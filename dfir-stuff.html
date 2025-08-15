@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Web Links</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #3A3B3C;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #444;
+    }
+
+    .ascii-art {
+      font-size: 17.3px;
+      line-height: 1.3;
+      font-family: "Lucida Console", "Courier New", monospace;
+      color: #00FF00;
+      background-color: #000000;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      white-space: pre-wrap;
+      overflow-x: auto;
+      box-shadow: 0 0 10px #00FF00;
+      margin-bottom: 40px;
+    }
+
+    .cursor {
+      display: inline-block;
+      animation: blink 1s step-start infinite;
+      color: #00FF00;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .link-section {
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .link-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00FF00; /* Hacker green */
+      font-family: "Lucida Console", "Courier New", monospace;
+      text-shadow: 0 0 7px #00FF00;
+      margin-bottom: 15px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .link-item {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s;
+      list-style: none;
+    }
+
+    .link-item:hover {
+      transform: scale(1.05);
+    }
+
+    .link-item a {
+      text-decoration: none;
+      color: #149414;
+      font-weight: bold;
+    }
+
+    .link-item a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .link-row {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>
+    <pre class="ascii-art">
+▓█████▄      █████▒    ██▓    ██▀███       ██████ ▄▄▄█████▓ █    ██   █████▒ █████▒
+▒██▀ ██▌   ▓██   ▒    ▓██▒   ▓██ ▒ ██▒   ▒██    ▒ ▓  ██▒ ▓▒ ██  ▓██▒▓██   ▒▓██   ▒ 
+░██   █▌   ▒████ ░    ▒██▒   ▓██ ░▄█ ▒   ░ ▓██▄   ▒ ▓██░ ▒░▓██  ▒██░▒████ ░▒████ ░ 
+░▓█▄   ▌   ░▓█▒  ░    ░██░   ▒██▀▀█▄       ▒   ██▒░ ▓██▓ ░ ▓▓█  ░██░░▓█▒  ░░▓█▒  ░ 
+░▒████▓    ░▒█░       ░██░   ░██▓ ▒██▒   ▒██████▒▒  ▒██▒ ░ ▒▒█████▓ ░▒█░   ░▒█░    
+ ▒▒▓  ▒     ▒ ░       ░▓     ░ ▒▓ ░▒▓░   ▒ ▒▓▒ ▒ ░  ▒ ░░   ░▒▓▒ ▒ ▒  ▒ ░    ▒ ░    
+ ░ ▒  ▒     ░          ▒ ░     ░▒ ░ ▒░   ░ ░▒  ░ ░    ░    ░░▒░ ░ ░  ░      ░      
+ ░ ░  ░     ░ ░        ▒ ░     ░░   ░    ░  ░  ░    ░       ░░░ ░ ░  ░ ░    ░ ░    
+   ░                   ░        ░              ░              ░                    
+ ░                                                                                
+<span class="cursor">█</span>
+    </pre>
+  </h1>
+
+  <div class="link-section">
+    <div class="link-title">C:\Blogs\Research</div>
+    <ul class="link-row">
+      <li class="link-item"><a href="https://cloud.google.com/blog/topics/threat-intelligence" target="_blank">mandiant</a></li>
+      <li class="link-item"><a href="https://redcanary.com/blog/?topic=threat-detection,incident-response" target="_blank">redcanary</a></li>
+      <li class="link-item"><a href="https://www.crowdstrike.com/en-us/blog/category.from-the-front-lines/" target="_blank">crowdstrike</a></li>
+      <li class="link-item"><a href="http://sentinelone.com/blog/category/from-the-front-lines/" target="_blank">sentinelone</a></li>
+      <li class="link-item"><a href="https://specterops.io/blog/category/research/?_gl=1*x6l548*_up*MQ..*_ga*MTY4ODczNzMyMi4xNzU1MjAwMTAx*_ga_53SGLN9EBJ*czE3NTUyMDAxMDAkbzEkZzAkdDE3NTUyMDAxMDAkajYwJGwwJGgw" target="_blank">spectreops</a></li>
+      <li class="link-item"><a href="https://unit42.paloaltonetworks.com/category/threat-research/" target="_blank">unit42</a></li>
+      <li class="link-item"><a href="https://thedfirreport.com/" target="_blank">thedfirreport</a></li>
+      <li class="link-item"><a href="https://news.sophos.com/en-us/" target="_blank">sophos</a></li>
+      <li class="link-item"><a href="https://securelist.com/" target="_blank">securelist</a></li>
+      <li class="link-item"><a href="https://www.schneier.com/" target="_blank">schneier</a></li>
+      <li class="link-item"><a href="https://isc.sans.edu/" target="_blank">packetstorm</a></li>
+      <li class="link-item"><a href="https://grahamcluley.com/" target="_blank">grahamcluley</a></li>
+      <li class="link-item"><a href="https://www.welivesecurity.com/en/" target="_blank">welivesecurity</a></li>
+      <li class="link-item"><a href="https://krebsonsecurity.com/" target="_blank">krebsonsecurity</a></li>
+      <li class="link-item"><a href="https://hackread.com/" target="_blank">hackread</a></li>
+      <li class="link-item"><a href="https://thehackernews.com" target="_blank">thehackernews</a></li>
+      <li class="link-item"><a href="https://www.jaiminton.com/#" target="_blank">jaiminton</a></li>
+      <li class="link-item"><a href="https://www.cybertriage.com/blog/#" target="_blank">cybertriage</a></li>
+      <li class="link-item"><a href="https://www.ntfs.com/index.html" target="_blank">ntfs</a></li>
+      <li class="link-item"><a href="https://www.ired.team/" target="_blank">readteamnotes</a></li>
+      <li class="link-item"><a href="https://ponderthebits.com/" target="_blank">ponderthebits</a></li>
+      <li class="link-item"><a href="https://www.ultimatewindowssecurity.com/" target="_blank">ultimatewindowssecurity</a></li>
+    </ul>
+  </div>
+
+  <div class="link-section">
+    <div class="link-title">D:\Tools</div>
+    <ul class="link-row">
+      <li class="link-item"><a href="https://www.virustotal.com/gui/home/upload" target="_blank">virustotal</a></li>
+      <li class="link-item"><a href="https://hybrid-analysis.com/" target="_blank">hybridanalysis</a></li>
+      <li class="link-item"><a href="https://malpedia.caad.fkie.fraunhofer.de/" target="_blank">malpedia</a></li>
+      <li class="link-item"><a href="https://bazaar.abuse.ch/browse/" target="_blank">bazaar</a></li>
+      <li class="link-item"><a href="" target="_blank">cyberchef</a></li>
+      <li class="link-item"><a href="https://regseek.github.io/" target="_blank">regseek</a></li>
+      <li class="link-item"><a href="https://grep.app/" target="_blank">grepapp</a></li>
+      <li class="link-item"><a href="https://argfuscator.net/" target="_blank">argfuscator</a></li>
+      <li class="link-item"><a href="https://lolol.farm/" target="_blank">lolfarm</a></li>
+      <li class="link-item"><a href="https://regex101.com/" target="_blank">regex101</a></li>
+      <li class="link-item"><a href="https://www.subnet-calculator.com/" target="_blank">subnetcalc</a></li>
+      <li class="link-item"><a href="https://chmod-calculator.com/" target="_blank">chmodcalc</a></li>
+      <li class="link-item"><a href="https://dfircheatsheet.github.io/" target="_blank">dfircheatsheet</a></li>
+      <li class="link-item"><a href="https://explainshell.com/#" target="_blank">explainshell</a></li>
+      <li class="link-item"><a href="https://www.kqlsearch.com/#" target="_blank">kqlsearch</a></li>
+      <li class="link-item"><a href="https://www.shodan.io/#" target="_blank">shodan</a></li>
+      <li class="link-item"><a href="https://whois.domaintools.com/#" target="_blank">domaintools</a></li>
+      <li class="link-item"><a href="https://attack.mitre.org/#" target="_blank">attack</a></li>
+    </ul>
+  </div>
+
+  <div class="link-section">
+    <div class="link-title">E:\Training</div>
+    <ul class="link-row">
+      <li class="link-item"><a href="https://www.networkdefense.io/p/course-list/" target="_blank">AND</a></li>
+      <li class="link-item"><a href="https://taggartinstitute.org/" target="_blank">taggartinstitute</a></li>
+      <li class="link-item"><a href="https://memoryforensic.com/" target="_blank">memoryforensic</a></li>
+      <li class="link-item"><a href="https://www.antisyphontraining.com/" target="_blank">antisyphontraining</a></li>
+      <li class="link-item"><a href="https://grizzly-byte.notion.site/6d4f372869cb411bbb3ed27ea7401029?v=ffd705f515234d568d559e10585ba5d9/" target="_blank">grizzlybyte</a></li>
+      <li class="link-item"><a href="https://academy.tcm-sec.com/courses/?affcode=770707_k3q9yom1" target="_blank">tcmsec</a></li>
+      <li class="link-item"><a href="https://maldevacademy.com/" target="_blank">maldevacademy</a></li>
+      <li class="link-item"><a href="https://training.13cubed.com/" target="_blank">13cubed</a></li>
+      <li class="link-item"><a href="https://vikas-singh.notion.site/Mastering-PowerShell-De-obfuscation-Beyond-the-Basics-198b0f0bbd7e801880c5c13d7f11200b" target="_blank">masteringdeobfuscation</a></li>
+      <li class="link-item"><a href="https://github.com/Krook9d/PurpleLab" target="_blank">purplelab</a></li>
+      <li class="link-item"><a href="https://pwn.college/" target="_blank">pwncollege</a></li>
+      <li class="link-item"><a href="https://redteamleaders.coursestack.com/catalog" target="_blank">redteamleaders</a></li>
+      <li class="link-item"><a href="https://taggartinstitute.org/p/intro-to-regular-expressions" target="_blank">taggarinstitute</a></li>
+      <li class="link-item"><a href="https://academy.intel-ops.io/courses/hunting-adversary-infra" target="_blank">intelopsacademy</a></li>
+      <li class="link-item"><a href="https://frsecure.com/cissp-mentor-program/" target="_blank">frsecure</a></li>
+      <li class="link-item"><a href="https://www.thecyberyeti.com/" target="_blank">thecyberyeti</a></li>
+      <li class="link-item"><a href="https://training.zeropointsecurity.co.uk/users/sign_in" target="_blank">zeropointsecurity</a></li>
+      <li class="link-item"><a href="https://www.pluralsight.com/courses/windows-internals?clickid=Cj0KCQjwsaqzBhDdARIsAK2gqnf6fHPE-R5fhmQ9RQFndh2e6QyJeZQ3GylyBDQERi4fEKzQ-LQ965YaAvyXEALw_wcB&utm_source=google&utm_medium=paid-search&utm_campaign=upskilling-and-reskilling&utm_term=ssi-na-us-dsa-courses&utm_content=free-trial&gad_source=1&gclid=Cj0KCQjwsaqzBhDdARIsAK2gqnf6fHPE-R5fhmQ9RQFndh2e6QyJeZQ3GylyBDQERi4fEKzQ-LQ965YaAvyXEALw_wcB" target="_blank">windowsinternals</a></li>
+      <li class="link-item"><a href="https://academy.hackthebox.com/" target="_blank">htbacademy</a></li>
+      <li class="link-item"><a href="https://account.hackthebox.com/login" target="_blank">htb</a></li>
+      <li class="link-item"><a href="https://ine.com/" target="_blank">ine</a></li>
+    </ul>
+  </div>
+
+</body>
+</html>
